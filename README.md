@@ -26,8 +26,8 @@ Most of my engineering time goes into reliable infrastructure — queues, idempo
 A `pnpm` TypeScript monorepo (`Fastify`, `BullMQ`, `Redis Lua`, `PostgreSQL`, `Prisma`, `Next.js`, `React Flow`) built to test reliable event delivery under load:
 
 - Validates workflow graphs with Kahn's cycle detection and drives branch/join progression through atomic Redis Lua scripts.
-- Enforces Redis + Postgres idempotency (`0` duplicates across a `1,000`-request `k6` storm at `519 req/s`), per-host token-bucket throttling, and sliding-window circuit breakers (`933 ms` trip to `14.5 s` recovery).
-- Ships with partial DLQ replay from the failed node, SSRF and HMAC-SHA256 webhook verification, WebSocket trace waterfalls, and 51 Vitest suites in CI (`9,137 jobs/min` across 4 workers at `0.00%` failure).
+- Enforces Redis + Postgres idempotency (`0` duplicates across a `1,000`-request `k6` storm at `519 req/s`), per-host token-bucket throttling, and sliding-window circuit breakers (`933 ms` trip to `14.6 s` recovery).
+- Ships with partial DLQ replay from the failed node, SSRF and HMAC-SHA256 webhook verification, WebSocket trace waterfalls, and 51 Vitest tests across 11 suites in CI (`9,137 jobs/min` across 4 workers at `0.00%` failure).
 
 <p align="center">
   <a href="https://relayflow-woad.vercel.app"><img src="https://raw.githubusercontent.com/Shaurya-agrawal782/RelayFlow/main/docs/assets/dag-studio.png" alt="RelayFlow DAG Studio — orders.ingest workflow with Kahn cycle guard" /></a>
