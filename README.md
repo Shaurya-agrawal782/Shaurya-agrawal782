@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f6feb&height=200&section=header&text=Shaurya%20Agrawal&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20Distributed%20Systems%20Engineer%20%7C%20Open-Source%20%26%20GSoC%20Aspirant&descSize=15&descColor=c9d1d9&descAlignY=61&animation=fadeIn" alt="Shaurya Agrawal Header Banner" />
+  <img src="./assets/header.svg" alt="Shaurya Agrawal — Full-Stack & Distributed Systems Engineer" />
 </p>
 
 <p align="center">
@@ -7,20 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shaurya-agrawal-13a4b532b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://shaurya-portfolio-5cw4.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://relayflow-woad.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/RelayFlow%20Live-1F6FEB?style=for-the-badge&logo=vercel&logoColor=white" alt="RelayFlow Live" />
-  </a>
-  <a href="mailto:shauryagrawq@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20(46%20Contests)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef 3 Star" />
-  <img src="https://komarev.com/ghpvc/?username=Shaurya-agrawal782&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/shaurya-agrawal-13a4b532b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://shaurya-portfolio-5cw4.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://relayflow-woad.vercel.app" target="_blank"><img src="https://img.shields.io/badge/RelayFlow%20Live-1F6FEB?style=for-the-badge&logo=vercel&logoColor=white" alt="RelayFlow Live" /></a>&nbsp;
+  <a href="mailto:shauryagrawq@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/CodeChef-3%E2%98%85-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef 3 Star" />&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Shaurya-agrawal782&label=Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -157,20 +149,12 @@ RelayFlow bridges raw fire-and-forget webhook queues and heavyweight enterprise 
 <h3 align="center">Open to GSoC, Open-Source Collaborations & Full-Stack / Systems Roles</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shaurya-agrawal-13a4b532b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Shaurya%20Agrawal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://shaurya-portfolio-5cw4.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/Shaurya-agrawal782/RelayFlow" target="_blank">
-    <img src="https://img.shields.io/badge/Flagship%20Project-RelayFlow-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="RelayFlow" />
-  </a>
-  <a href="mailto:shauryagrawq@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shauryagrawq%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/shaurya-agrawal-13a4b532b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Shaurya%20Agrawal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://shaurya-portfolio-5cw4.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://github.com/Shaurya-agrawal782/RelayFlow" target="_blank"><img src="https://img.shields.io/badge/Flagship%20Project-RelayFlow-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="RelayFlow" /></a>&nbsp;
+  <a href="mailto:shauryagrawq@gmail.com"><img src="https://img.shields.io/badge/Email-shauryagrawq%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,45:161b22,100:0d1117&height=100&section=footer" alt="Footer Wave" />
+  <img src="./assets/footer.svg" alt="Shaurya Agrawal Footer" />
 </p>

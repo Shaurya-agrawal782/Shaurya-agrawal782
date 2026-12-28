@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" fill="none">
+  <defs>
+    <clipPath id="footerClip">
+      <rect width="880" height="54" rx="12"/>
+    </clipPath>
+    <linearGradient id="bottomAccent" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F6FEB"/>
+      <stop offset="50%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#A371F7"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <rect width="880" height="54" fill="#0D1117"/>
+    <rect x="0" y="51" width="880" height="3" fill="url(#bottomAccent)"/>
+    <text x="440" y="31" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4">Engineered with precision · Shaurya Agrawal · Bhopal, India</text>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="53" rx="11.5" stroke="#30363D" stroke-width="1"/>
+</svg>
