@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Shaurya Agrawal — Software Developer" />
+  <img src="./assets/banner.svg" alt="Shaurya Agrawal — Software Developer" />
 </p>
 
 <p align="center">
