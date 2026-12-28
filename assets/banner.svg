@@ -8,45 +8,50 @@
   <g clip-path="url(#frameClip)">
     <rect width="880" height="210" fill="#111317"/>
 
-    <!-- Subtle editorial left content -->
-    <text x="52" y="62" fill="#7D8590" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Software Developer  /  Bhopal</text>
+    <!-- Left editorial typography -->
+    <text x="48" y="58" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Software Developer  /  Bhopal, India</text>
 
-    <text x="52" y="108" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.9">Shaurya Agrawal</text>
+    <text x="48" y="106" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-1">Shaurya Agrawal</text>
 
-    <text x="52" y="140" fill="#9DA5B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Distributed backends, workflow engines, and full-stack web apps.</text>
+    <text x="48" y="138" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Distributed backends, workflow engines, and full-stack web apps.</text>
 
-    <line x1="52" y1="166" x2="96" y2="166" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    <line x1="48" y1="165" x2="96" y2="165" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
 
     <!-- Vertical architectural hairline -->
-    <line x1="584" y1="36" x2="584" y2="174" stroke="#21252C" stroke-width="1"/>
+    <line x1="576" y1="34" x2="576" y2="176" stroke="#242933" stroke-width="1"/>
 
-    <!-- Minimalist abstract DAG topology motif (right) -->
+    <!-- Right minimalist DAG topology schematic -->
     <g>
-      <!-- Faint construction arcs & guidelines -->
-      <circle cx="732" cy="105" r="76" stroke="#1A1D24" stroke-width="1"/>
-      <circle cx="732" cy="105" r="46" stroke="#1E222A" stroke-width="1" stroke-dasharray="3 4"/>
-      <line x1="612" y1="105" x2="844" y2="105" stroke="#1A1D24" stroke-width="1"/>
+      <!-- Construction geometry -->
+      <circle cx="728" cy="105" r="78" stroke="#1E232C" stroke-width="1"/>
+      <circle cx="728" cy="105" r="48" stroke="#232833" stroke-width="1" stroke-dasharray="3 4"/>
+      <line x1="604" y1="105" x2="852" y2="105" stroke="#1E232C" stroke-width="1"/>
+      <line x1="728" y1="22" x2="728" y2="188" stroke="#1E232C" stroke-width="1"/>
 
-      <!-- Topological branches -->
-      <path d="M 642 105 C 668 105, 672 64, 704 64" stroke="#2E3440" stroke-width="1.35" fill="none"/>
-      <path d="M 642 105 C 668 105, 672 146, 704 146" stroke="#2E3440" stroke-width="1.35" fill="none"/>
-      <path d="M 704 64 C 734 64, 738 82, 756 82" stroke="#2E3440" stroke-width="1.35" fill="none"/>
-      <path d="M 704 146 C 734 146, 738 128, 756 128" stroke="#2E3440" stroke-width="1.35" fill="none"/>
-      <path d="M 756 82 C 776 82, 780 105, 804 105" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
-      <path d="M 756 128 C 776 128, 780 105, 804 105" stroke="#2E3440" stroke-width="1.35" fill="none"/>
+      <!-- Precision tick marks on outer compass -->
+      <line x1="728" y1="24" x2="728" y2="31" stroke="#303642" stroke-width="1"/>
+      <line x1="728" y1="179" x2="728" y2="186" stroke="#303642" stroke-width="1"/>
+
+      <!-- Topological edges -->
+      <path d="M 634 105 C 660 105, 666 62, 698 62" stroke="#3B4252" stroke-width="1.5" fill="none"/>
+      <path d="M 634 105 C 660 105, 666 148, 698 148" stroke="#3B4252" stroke-width="1.5" fill="none"/>
+      <path d="M 698 62 C 728 62, 734 80, 754 80" stroke="#3B82F6" stroke-opacity="0.7" stroke-width="1.6" fill="none"/>
+      <path d="M 698 148 C 728 148, 734 130, 754 130" stroke="#3B4252" stroke-width="1.5" fill="none"/>
+      <path d="M 754 80 C 776 80, 780 105, 806 105" stroke="#10B981" stroke-opacity="0.8" stroke-width="1.6" fill="none"/>
+      <path d="M 754 130 C 776 130, 780 105, 806 105" stroke="#3B4252" stroke-width="1.5" fill="none"/>
 
       <!-- Nodes -->
-      <circle cx="642" cy="105" r="4" fill="#111317" stroke="#6E7681" stroke-width="1.5"/>
-      <circle cx="704" cy="64" r="4" fill="#111317" stroke="#6E7681" stroke-width="1.5"/>
-      <circle cx="704" cy="146" r="4" fill="#111317" stroke="#6E7681" stroke-width="1.5"/>
-      <circle cx="756" cy="82" r="4" fill="#111317" stroke="#3B82F6" stroke-width="1.5"/>
-      <circle cx="756" cy="128" r="4" fill="#111317" stroke="#6E7681" stroke-width="1.5"/>
+      <circle cx="634" cy="105" r="4.5" fill="#111317" stroke="#94A3B8" stroke-width="1.6"/>
+      <circle cx="698" cy="62" r="4.5" fill="#111317" stroke="#3B82F6" stroke-width="1.6"/>
+      <circle cx="698" cy="148" r="4.5" fill="#111317" stroke="#64748B" stroke-width="1.6"/>
+      <circle cx="754" cy="80" r="4.5" fill="#111317" stroke="#3B82F6" stroke-width="1.6"/>
+      <circle cx="754" cy="130" r="4.5" fill="#111317" stroke="#64748B" stroke-width="1.6"/>
 
-      <!-- Focal sink node -->
-      <circle cx="804" cy="105" r="11" stroke="#3B82F6" stroke-opacity="0.3" stroke-width="1"/>
-      <circle cx="804" cy="105" r="4.5" fill="#3B82F6"/>
+      <!-- Terminal success sink node -->
+      <circle cx="806" cy="105" r="12" stroke="#10B981" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="806" cy="105" r="5" fill="#10B981"/>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="879" height="209" rx="5.5" stroke="#262A32" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="209" rx="5.5" stroke="#2B303A" stroke-width="1"/>
 </svg>

@@ -14,38 +14,68 @@
 
 ---
 
-I'm a software developer and computer science student in Bhopal, currently working contract at Apisomi where I build client-facing React and Next.js applications. Outside of client work, I spend most of my time on backend infrastructure, distributed workflows, and type-safe web systems.
+Software developer and CS undergraduate in Bhopal, building client-facing React and Next.js products at Apisomi alongside backend and distributed systems projects.
 
-Lately I've been focused on [RelayFlow](https://github.com/Shaurya-agrawal782/RelayFlow), a distributed webhook and DAG execution engine I built to test idempotency, Lua rate limiting, and circuit breakers under load. I'm preparing for GSoC open-source contributions and open to full-stack or backend engineering roles.
+Most of my engineering time goes into reliable infrastructure — queues, idempotency, rate limiting, and type-safe monorepos — and I'm actively preparing for GSoC open-source work alongside full-stack and systems roles.
 
 ## Projects
 
 ### [RelayFlow](https://github.com/Shaurya-agrawal782/RelayFlow)
 *Distributed webhook and DAG workflow execution engine* — [Live Workbench](https://relayflow-woad.vercel.app) · [Benchmarks](https://github.com/Shaurya-agrawal782/RelayFlow/blob/main/benchmarks/RESULTS.md) · [CI](https://github.com/Shaurya-agrawal782/RelayFlow/actions/workflows/ci.yml)
 
-A `pnpm` TypeScript monorepo (`Fastify`, `BullMQ`, `Redis Lua`, `PostgreSQL`, `Prisma`, `Next.js`, `React Flow`) exploring reliable event orchestration. Workflow authoring rejects cycles via Kahn's algorithm; workers enforce Redis + Postgres idempotency keys, per-host token-bucket throttling, sliding-window circuit breakers (`CLOSED` → `OPEN` → `HALF_OPEN`), partial DLQ replay from the failed node, outbound SSRF/HMAC-SHA256 guards, and WebSocket execution waterfalls.
+A `pnpm` TypeScript monorepo (`Fastify`, `BullMQ`, `Redis Lua`, `PostgreSQL`, `Prisma`, `Next.js`, `React Flow`) built to test reliable event delivery under load:
 
-Verified with 51 Vitest unit and integration tests across 11 suites and Dockerized `k6` load tests (519 req/s idempotency storm with 0 DB duplicates across 1,000 requests; 9,137 jobs/min across 4 workers at 0.00% failure; 933 ms circuit trip to 14.5 s recovery).
+- Validates workflow graphs with Kahn's cycle detection and drives branch/join progression through atomic Redis Lua scripts.
+- Enforces Redis + Postgres idempotency (`0` duplicates across a `1,000`-request `k6` storm at `519 req/s`), per-host token-bucket throttling, and sliding-window circuit breakers (`933 ms` trip to `14.5 s` recovery).
+- Ships with partial DLQ replay from the failed node, SSRF and HMAC-SHA256 webhook verification, WebSocket trace waterfalls, and 51 Vitest suites in CI (`9,137 jobs/min` across 4 workers at `0.00%` failure).
+
+<p align="center">
+  <a href="https://relayflow-woad.vercel.app"><img src="https://raw.githubusercontent.com/Shaurya-agrawal782/RelayFlow/main/docs/assets/dag-studio.png" alt="RelayFlow DAG Studio — orders.ingest workflow with Kahn cycle guard" /></a>
+  <br />
+  <sub>DAG Studio — live Kahn cycle check, delivery policies, and node inspector (<a href="https://relayflow-woad.vercel.app">open workbench</a>)</sub>
+</p>
+
+<details>
+  <summary>More workbench views: execution trace waterfall &amp; chaos simulator</summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top"><a href="https://relayflow-woad.vercel.app"><img src="https://raw.githubusercontent.com/Shaurya-agrawal782/RelayFlow/main/docs/assets/trace-waterfall.png" alt="RelayFlow Execution Trace Waterfall" /></a></td>
+      <td width="50%" valign="top"><a href="https://relayflow-woad.vercel.app"><img src="https://raw.githubusercontent.com/Shaurya-agrawal782/RelayFlow/main/docs/assets/chaos-simulator.png" alt="RelayFlow Chaos Simulator and Circuit Breaker Telemetry" /></a></td>
+    </tr>
+    <tr>
+      <td align="center"><sub>Trace waterfall &amp; HMAC-SHA256 attempt inspector</sub></td>
+      <td align="center"><sub>Chaos simulator &amp; circuit breaker state transitions</sub></td>
+    </tr>
+  </table>
+</details>
 
 ### [CivicTrust AI](https://github.com/Shaurya-agrawal782/CivicTrust-AI)
 *Citizen grievance classification and routing platform* — [Live](https://civictrust-app.onrender.com)
 
-Built three role-based portals (citizen, department, admin) over 25+ REST endpoints with React 19, Node.js, Express, and MongoDB. Combines a Leaflet hotspot map, QR-zone intake, Recharts analytics, and Gemini 1.5 Flash routing backed by deterministic keyword fallback so intake keeps running during AI downtime.
+- Built three role-based portals (`citizen`, `department`, `admin`) over 25+ REST endpoints with React 19, Node.js, Express, and MongoDB.
+- Combines Leaflet hotspot mapping, QR-zone intake, Recharts analytics, and Gemini 1.5 Flash routing backed by deterministic keyword fallback so intake never blocks during AI downtime.
 
 ### [IQAC Management System](https://github.com/Shaurya-agrawal782/IQAC)
 *Institutional accreditation and reporting suite* — [Live](https://iqac-rho.vercel.app)
 
-Architected four role-based interfaces (IQAC admin, HOD, faculty, student) backed by 9 REST modules, 50+ endpoints, and 18 Mongoose schemas with JWT and RBAC. Integrates Mistral natural-language search, student risk prediction, and automated PDFKit/ExcelJS reporting for NAAC/NBA documentation.
+- Architected four role-based interfaces (`IQAC admin`, `HOD`, `faculty`, `student`) across 9 REST modules, 50+ endpoints, and 18 Mongoose schemas with JWT and RBAC.
+- Integrates Mistral natural-language search, student risk prediction, and automated PDFKit/ExcelJS reporting for NAAC/NBA documentation.
 
-Also shipped: [ChoicePilot](https://github.com/Shaurya-agrawal782/ChoicePilot) (TypeScript engineering counselling & route comparison tool · [Live](https://choice-pilot.vercel.app)) and [DisasterConnect](https://github.com/Shaurya-agrawal782/DisasterConnect) (crowd safety heatmap & dispatch platform · [Live](https://disaster-connect-iota.vercel.app)).
+| Also shipped | Stack | Links |
+| :--- | :--- | :--- |
+| **ChoicePilot** — Explainable engineering counselling & route comparison | `TypeScript` · `Next.js` · `React` | [Live](https://choice-pilot.vercel.app) · [Code](https://github.com/Shaurya-agrawal782/ChoicePilot) |
+| **DisasterConnect** — Event crowd safety heatmap & emergency dispatch | `JavaScript` · `Node.js` · `MongoDB` | [Live](https://disaster-connect-iota.vercel.app) · [Code](https://github.com/Shaurya-agrawal782/DisasterConnect) |
 
 ## Experience
 
-**Apisomi** — Software Developer (Contract), *Aug 2026 – Present (Remote)*  
-Building client-facing web interfaces across three projects in a 7-member engineering team, owning features from requirement breakdown through production deployment and debugging across React, Next.js, REST APIs, and the data layer.
+**Apisomi** — Software Developer (Contract), *Aug 2026 – Present (Remote)*
+- Building client-facing web interfaces across three projects in a 7-member engineering team, owning features from requirements through production deployment.
+- Wiring responsive React and Next.js interfaces to REST APIs and debugging end to end across browser, API, and data layers.
 
-**Apisomi** — Web Development Intern, *Jul 2026 – Oct 2026 (Remote)*  
-Built the official website for Craving Digital and shipped an enterprise client web application (NDA) using React, Next.js, and TypeScript with focus on API integration, page speed, and SEO.
+**Apisomi** — Web Development Intern, *Jul 2026 – Oct 2026 (Remote)*
+- Built the official website for Craving Digital and delivered an enterprise client web application (under NDA) with React, Next.js, and TypeScript.
+- Focused on clean API integration, page speed, SEO, and production rollouts.
 
 ## Stack
 
@@ -61,10 +91,3 @@ Built the official website for Craving Digital and shipped an enterprise client 
 - **Education:** B.Tech in Computer Science & Engineering (AI/ML), Technocrats Institute of Technology, Bhopal (2024–2028, 8.33 CGPA).
 - **Competitions & Teaching:** 3x hackathon winner (including MLH Hack Days 2.0 and runner-up at BGI National-Level Hackathon) and 6x finalist; Best UI/UX Award at LNCT Battle of Build; CodeChef 3★ across 46 rated contests (100-day streak); taught Java fundamentals to 20+ students at TIT Coding Club.
 - **Certifications:** Microsoft Azure Fundamentals (AZ-900), Microsoft Generative AI Essentials, Google Gemini Student Developer, Red Hat Linux Fundamentals.
-
----
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shaurya-agrawal782&theme=github_dark" height="190" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shaurya-agrawal782&theme=github_dark" height="190" alt="Top Languages" />
-</p>
